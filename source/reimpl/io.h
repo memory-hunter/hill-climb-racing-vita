@@ -40,7 +40,7 @@ extern "C" {
 #define DT_WHT 14
 #endif
 
-typedef struct __attribute__((__packed__)) stat64_bionic {
+typedef struct stat64_bionic {
     unsigned long long st_dev;
     unsigned char __pad0[4];
     unsigned long __st_ino;
@@ -59,7 +59,7 @@ typedef struct __attribute__((__packed__)) stat64_bionic {
     unsigned long long st_ino;
 } stat64_bionic;
 
-typedef struct __attribute__((__packed__)) dirent64_bionic {
+typedef struct dirent64_bionic {
     int16_t d_ino; // 2 bytes // offset 0x0
     int64_t d_off; // 8 bytes // offset 0x2
     uint64_t d_reclen; // 8 bytes // 0xA
