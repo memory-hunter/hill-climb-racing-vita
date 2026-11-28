@@ -42,6 +42,11 @@ In order to properly install the game, you'll have to follow these steps precise
 - Open the `.apk` with any zip explorer (like [7-Zip](https://www.7-zip.org/)) and extract `assets` folder from the `.apk` into `ux0:data/hcr`. Also, extract `libgame.so` from `lib/armeabi-v7a/` in the same directory.
 - Place the `.apk` itself inside `ux0:data/hcr` and rename to `base.apk`.
 
+Minor notes:
+- Before the game jumps to the loading screen after launching it, or after finishing a play session, don't quit the game immediately.
+  - Wait for around 3 seconds and then quit, otherwise your game may crash or your save data may be corrupted.
+  - If you still happen to crash/corrupt your save file, there is a backup inside `ux0:/data/hcr` folder with the name `SharedPreferences.bin.bak`. Simply remove the `.bak` by renaming and the game should work again, but some progress may be lost.
+
   Your final folder layout should look like:
   ```
    └── hcr/
